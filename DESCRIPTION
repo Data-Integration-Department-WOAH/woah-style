@@ -1,6 +1,6 @@
 Package: woahStyle
 Type: Package
-Title: WOAH color Palette
+Title: WOAH Style
 Version: 0.1.0
 Authors@R: c(
     person(
@@ -9,8 +9,8 @@ Authors@R: c(
       role = c("aut", "cre")
     )
   )
-Description: Provides the official color palette of the World Organisation for Animal Health (WOAH). 
-    This package ensures consistent color use across reports, dashboards, and visual outputs.
+Description: Provides the features of WOAH's brand manual. 
+    This package ensures consistent WOAH style use across reports, dashboards, and visual outputs.
 License: MIT + file LICENSE
 Encoding: UTF-8
 LazyData: true
